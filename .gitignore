@@ -1,0 +1,18 @@
+# Настройки конкретного разработчика
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Секреты и локальные переменные
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Зависимости и сгенерированные файлы прототипов
+node_modules/
+dist/
+coverage/
+
+# Файлы ОС
+.DS_Store
+Thumbs.db
